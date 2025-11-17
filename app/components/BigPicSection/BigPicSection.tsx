@@ -43,7 +43,7 @@ const inView = useInView(pRef);
 
       <div className="p w-[80%] text-[var(--color-text)]/[1] text-[18px] ">
         <p >
-            Area turns your data into clear, vibrant visuals that show you exactly what's happening in each region.
+            Area turns your data into clear, vibrant visuals that show you exactly what&apos;s happening in each region.
         </p>
       </div>
 

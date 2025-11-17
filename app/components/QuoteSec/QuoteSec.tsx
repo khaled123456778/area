@@ -18,7 +18,7 @@ export default function QuoteSec() {
     “I was skeptical, but Area has completely 
     transformed the way I manage my business. The data
      visualizations are so clear and intuitive, and  the platform is 
-    so easy to use. I can't imagine  running my company without it.”
+    so easy to use. I can &apos;t imagine  running my company without it.”
 </p>
  </div>
 
