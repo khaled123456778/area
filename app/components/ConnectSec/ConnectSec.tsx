@@ -56,4 +56,5 @@ Schedule a quick call to learn how Area can turn your regional data into a
     </section>
   </>
 })
+contact.displayName = "contact";
 export default contact

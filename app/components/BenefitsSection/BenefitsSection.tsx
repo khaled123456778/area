@@ -184,5 +184,7 @@ const BenefitsSection = forwardRef<HTMLDivElement,BenefitsSectionProps>((props, 
   
   </>
 })
+BenefitsSection.displayName = "BenefitsSection";
+
 export default BenefitsSection;
 

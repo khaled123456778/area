@@ -49,4 +49,5 @@ Why Choose Area?
   </>
   
 })
+SpecesSection.displayName = "SpecesSection";
 export default SpecesSection;

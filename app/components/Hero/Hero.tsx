@@ -191,5 +191,6 @@ id={props.id}
      
       </>
  } )
+Hero.displayName = "Hero";
 
 export default Hero;
